@@ -2,7 +2,7 @@
 
 Tests for AXI memory-mapped register access.
 
-Copyright (c) 2026 Centro Tecnolóxico de Telecomunicacións (GRADIANT) 
+Copyright (c) 2026 Centro Tecnolóxico de Telecomunicacións (GRADIANT)
 All Rights Reserved
 """
 
