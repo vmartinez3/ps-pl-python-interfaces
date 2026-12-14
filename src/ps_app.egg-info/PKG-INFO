@@ -1,0 +1,29 @@
+Metadata-Version: 2.4
+Name: ps-app
+Version: 1.0
+Summary: PS-PL Interfaces project demo in Python
+Author: Valentín Martínez López
+Author-email: vmartinez@gradiant.org
+License: Gradiant
+Requires-Python: >=3.10
+License-File: LICENSE
+Requires-Dist: numpy
+Requires-Dist: scipy
+Requires-Dist: matplotlib
+Requires-Dist: inotify_simple
+Requires-Dist: gpiod
+Requires-Dist: pytest
+Requires-Dist: pylint
+Requires-Dist: pandas
+Provides-Extra: dev
+Requires-Dist: pytest; extra == "dev"
+Requires-Dist: pylint; extra == "dev"
+Requires-Dist: pandas; extra == "dev"
+Dynamic: author
+Dynamic: author-email
+Dynamic: license
+Dynamic: license-file
+Dynamic: provides-extra
+Dynamic: requires-dist
+Dynamic: requires-python
+Dynamic: summary

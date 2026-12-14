@@ -1,0 +1,40 @@
+{
+    "name": "PS-PL Interfaces Dev",
+    "build": {
+        "dockerfile": "Dockerfile",
+        "context": ".."
+    },
+    "workspaceFolder": "/workspace",
+    "workspaceMount": "source=${localWorkspaceFolder},target=/workspace,type=bind,consistency=cached",
+    "customizations": {
+        "vscode": {
+            "settings": {
+                "python.defaultInterpreterPath": "/opt/venv/bin/python",
+                "python.testing.pytestEnabled": true,
+                "python.testing.pytestArgs": [
+                    "test/host",
+                    "-v"
+                ],
+                "python.testing.cwd": "/workspace",
+                "python.analysis.extraPaths": [
+                    "src",
+                    "test"
+                ],
+                "python.linting.pylintEnabled": true,
+                "terminal.integrated.env.linux": {
+                    "PYTHONPATH": "/workspace/src:/workspace/test"
+                },
+                "editor.formatOnSave": true
+            },
+            "extensions": [
+                "ms-python.python",
+                "ms-python.pylint",
+                "ms-python.vscode-pylance"
+            ]
+        }
+    },
+    "containerEnv": {
+        "PYTHONPATH": "/workspace/src:/workspace/test"
+    },
+    "postCreateCommand": "/opt/venv/bin/pip install --no-cache-dir -e '.[dev]'"
+}

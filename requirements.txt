@@ -1,0 +1,15 @@
+# Firmware
+numpy
+scipy
+matplotlib
+pandas
+
+# Detectar cambio en directorio
+inotify_simple
+
+# GPIO
+gpiod
+
+# Testing & linting
+pytest
+pylint
