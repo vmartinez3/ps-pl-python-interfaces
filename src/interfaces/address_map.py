@@ -13,19 +13,14 @@ PROCESSING_CTRL = HardwareInterface(
     region=AddressRegion(0xA400_0000, 0x1000),
 )
 
-NCO_CTRL = HardwareInterface(
-    name="nco_ctrl",
-    region=AddressRegion(0xA400_1000, 0x1000),
-)
-
 SIGNAL_CFG_1 = HardwareInterface(
     name="signal_cfg_1",
-    region=AddressRegion(0xA400_2000, 0x1000),
+    region=AddressRegion(0xA400_1000, 0x1000),
 )
 
 SIGNAL_CFG_2 = HardwareInterface(
     name="signal_cfg_2",
-    region=AddressRegion(0xA400_3000, 0x1000),
+    region=AddressRegion(0xA400_2000, 0x1000),
 )
 
 
@@ -36,7 +31,7 @@ RAM_WRITE = HardwareInterface(
 )
 
 RAM_READ = HardwareInterface(
-    name=f"ram_read",
+    name="ram_read",
     region=AddressRegion(0x1000_0000, 0x1000_0000),
 )
 
